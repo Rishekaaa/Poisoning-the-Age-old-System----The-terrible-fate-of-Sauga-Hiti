@@ -139,6 +139,22 @@
         <input id="galleryImage2Url" type="url" />
       </div>
       <div class="editor-row">
+        <label for="galleryImage3Url">Gallery image 3 URL</label>
+        <input id="galleryImage3Url" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="galleryImage4Url">Gallery image 4 URL</label>
+        <input id="galleryImage4Url" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="galleryImage5Url">Gallery image 5 URL</label>
+        <input id="galleryImage5Url" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="galleryImage6Url">Gallery image 6 URL</label>
+        <input id="galleryImage6Url" type="url" />
+      </div>
+      <div class="editor-row">
         <label for="audioTitleInput">Audio section title</label>
         <input id="audioTitleInput" type="text" />
       </div>
@@ -151,9 +167,40 @@
         <input id="audioUrlInput" type="url" />
       </div>
       <div class="editor-row">
+        <label for="video2TitleInput">Second video section title</label>
+        <input id="video2TitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="video2TextInput">Second video description</label>
+        <textarea id="video2TextInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="video2UrlInput">Second video source URL</label>
+        <input id="video2UrlInput" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="video2PosterInput">Second video poster URL</label>
+        <input id="video2PosterInput" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="video3TitleInput">Third video section title</label>
+        <input id="video3TitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="video3TextInput">Third video description</label>
+        <textarea id="video3TextInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="video3UrlInput">Third video source URL</label>
+        <input id="video3UrlInput" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="video3PosterInput">Third video poster URL</label>
+        <input id="video3PosterInput" type="url" />
+      </div>
+      <div class="editor-row">
         <label for="timeline1Input">Timeline item 1</label>
         <input id="timeline1Input" type="text" />
-      </div>
       <div class="editor-row">
         <label for="timeline2Input">Timeline item 2</label>
         <input id="timeline2Input" type="text" />
@@ -229,6 +276,36 @@
       <div class="gallery">
         <img id="galleryImage1" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Historic spout with fresco" />
         <img id="galleryImage2" src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80" alt="Narrow street near water system" />
+        <img id="galleryImage3" src="https://images.unsplash.com/photo-1499084732479-de2c02d45fcc?auto=format&fit=crop&w=700&q=80" alt="Old stone water channel" />
+        <img id="galleryImage4" src="https://images.unsplash.com/photo-1496483648148-47c686dc86a8?auto=format&fit=crop&w=700&q=80" alt="Historic city lane" />
+        <img id="galleryImage5" src="https://images.unsplash.com/photo-1516908205727-40afad9449d2?auto=format&fit=crop&w=700&q=80" alt="Detail of an old fountain" />
+        <img id="galleryImage6" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="City water pathway" />
+      </div>
+    </section>
+
+    <section class="scene alt">
+      <div class="scene-text">
+        <h3 class="editable-text" id="video2Title">A second video dispatch</h3>
+        <p class="editable-text" id="video2Text">Another short feature video that adds depth and context to your story.</p>
+      </div>
+      <div class="scene-media">
+        <video id="scene3Video" controls poster="https://images.unsplash.com/photo-1515303860523-89a8f77fcd1d?auto=format&fit=crop&w=1200&q=80">
+          <source id="scene3VideoSrc" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video.
+        </video>
+      </div>
+    </section>
+
+    <section class="scene alt">
+      <div class="scene-text">
+        <h3 class="editable-text" id="video3Title">A third feature video</h3>
+        <p class="editable-text" id="video3Text">A final visual segment to round out the report.</p>
+      </div>
+      <div class="scene-media">
+        <video id="scene4Video" controls poster="https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?auto=format&fit=crop&w=1200&q=80">
+          <source id="scene4VideoSrc" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+          Your browser does not support HTML5 video.
+        </video>
       </div>
     </section>
 
@@ -285,9 +362,21 @@
       galleryDesc: 'Scenes from the lanes around Sauga Hiti, captured in the moment where heritage gives way to hazard.',
       galleryImage1Url: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80',
       galleryImage2Url: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80',
+      galleryImage3Url: 'https://images.unsplash.com/photo-1499084732479-de2c02d45fcc?auto=format&fit=crop&w=700&q=80',
+      galleryImage4Url: 'https://images.unsplash.com/photo-1496483648148-47c686dc86a8?auto=format&fit=crop&w=700&q=80',
+      galleryImage5Url: 'https://images.unsplash.com/photo-1516908205727-40afad9449d2?auto=format&fit=crop&w=700&q=80',
+      galleryImage6Url: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80',
       audioTitle: 'Audio dispatch',
       audioDesc: 'Listen to the sounds of the old city and a firsthand account from a local resident.',
       audioUrl: 'https://www.w3schools.com/html/horse.mp3',
+      video2Title: 'A second video dispatch',
+      video2Text: 'Another short feature video that adds depth and context to your story.',
+      video2Url: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+      video2Poster: 'https://images.unsplash.com/photo-1515303860523-89a8f77fcd1d?auto=format&fit=crop&w=1200&q=80',
+      video3Title: 'A third feature video',
+      video3Text: 'A final visual segment to round out the report.',
+      video3Url: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+      video3Poster: 'https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?auto=format&fit=crop&w=1200&q=80',
       timeline1: '1550s — Sauga Hiti built as part of a royal water network.',
       timeline2: '1970s — Urban growth begins to strain local drains.',
       timeline3: '2000s — Sewage seepage appears near the heritage site.',
@@ -359,6 +448,14 @@
       setText('galleryDesc', data.galleryDesc);
       setAttr('galleryImage1', 'src', data.galleryImage1Url);
       setAttr('galleryImage2', 'src', data.galleryImage2Url);
+      setAttr('galleryImage3', 'src', data.galleryImage3Url);
+      setAttr('galleryImage4', 'src', data.galleryImage4Url);
+      setText('video2Title', data.video2Title);
+      setText('video2Text', data.video2Text);
+      setAttr('scene3VideoSrc', 'src', data.video2Url);
+      setAttr('scene3Video', 'poster', data.video2Poster);
+      const video3 = document.getElementById('scene3Video');
+      if (video3) video3.load();
       setText('audioTitle', data.audioTitle);
       setText('audioDesc', data.audioDesc);
       setAttr('audioSrc', 'src', data.audioUrl);
@@ -396,9 +493,21 @@
       document.getElementById('galleryDescInput').value = data.galleryDesc;
       document.getElementById('galleryImage1Url').value = data.galleryImage1Url;
       document.getElementById('galleryImage2Url').value = data.galleryImage2Url;
+      document.getElementById('galleryImage3Url').value = data.galleryImage3Url;
+      document.getElementById('galleryImage4Url').value = data.galleryImage4Url;
+      document.getElementById('galleryImage5Url').value = data.galleryImage5Url;
+      document.getElementById('galleryImage6Url').value = data.galleryImage6Url;
       document.getElementById('audioTitleInput').value = data.audioTitle;
       document.getElementById('audioDescInput').value = data.audioDesc;
       document.getElementById('audioUrlInput').value = data.audioUrl;
+      document.getElementById('video2TitleInput').value = data.video2Title;
+      document.getElementById('video2TextInput').value = data.video2Text;
+      document.getElementById('video2UrlInput').value = data.video2Url;
+      document.getElementById('video2PosterInput').value = data.video2Poster;
+      document.getElementById('video3TitleInput').value = data.video3Title;
+      document.getElementById('video3TextInput').value = data.video3Text;
+      document.getElementById('video3UrlInput').value = data.video3Url;
+      document.getElementById('video3PosterInput').value = data.video3Poster;
       document.getElementById('timeline1Input').value = data.timeline1;
       document.getElementById('timeline2Input').value = data.timeline2;
       document.getElementById('timeline3Input').value = data.timeline3;
@@ -433,9 +542,21 @@
         galleryDesc: getText('galleryDesc'),
         galleryImage1Url: document.getElementById('galleryImage1Url').value.trim(),
         galleryImage2Url: document.getElementById('galleryImage2Url').value.trim(),
+        galleryImage3Url: document.getElementById('galleryImage3Url').value.trim(),
+        galleryImage4Url: document.getElementById('galleryImage4Url').value.trim(),
+        galleryImage5Url: document.getElementById('galleryImage5Url').value.trim(),
+        galleryImage6Url: document.getElementById('galleryImage6Url').value.trim(),
         audioTitle: getText('audioTitle'),
         audioDesc: getText('audioDesc'),
         audioUrl: document.getElementById('audioUrlInput').value.trim(),
+        video2Title: getText('video2Title'),
+        video2Text: getText('video2Text'),
+        video2Url: document.getElementById('video2UrlInput').value.trim(),
+        video2Poster: document.getElementById('video2PosterInput').value.trim(),
+        video3Title: getText('video3Title'),
+        video3Text: getText('video3Text'),
+        video3Url: document.getElementById('video3UrlInput').value.trim(),
+        video3Poster: document.getElementById('video3PosterInput').value.trim(),
         timeline1: getText('timeline1'),
         timeline2: getText('timeline2'),
         timeline3: getText('timeline3'),
