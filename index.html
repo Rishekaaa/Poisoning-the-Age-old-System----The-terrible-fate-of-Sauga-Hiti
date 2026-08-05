@@ -11,8 +11,8 @@
   <header class="site-header">
     <div class="header-inner">
       <div class="brand">
-        <span class="eyebrow">The Chronicle</span>
-        <h1>Poisoning the Age-old System</h1>
+        <span class="eyebrow editable-text" id="siteEyebrow">The Chronicle</span>
+        <h1 class="editable-text" id="siteTitle">Poisoning the Age-old System</h1>
       </div>
       <nav class="site-nav">
         <a href="#report">Report</a>
@@ -23,46 +23,187 @@
     </div>
   </header>
 
+  <section class="editor-controls">
+    <button id="editToggle">Edit article</button>
+    <button id="saveButton" class="primary hidden">Save changes</button>
+    <button id="resetButton" class="secondary hidden">Reset defaults</button>
+    <p class="editor-hint hidden">Click any text on the page to edit it directly. Use the panel below to update images, audio, and video sources.</p>
+  </section>
+
   <section class="hero">
     <div class="hero-copy">
-      <p class="kicker">Investigative report</p>
-      <h2>How Patan’s 16th-century Sauga Hiti became a modern sewage hazard</h2>
-      <p>From historic water spouts to contaminated streets, this article traces the decay of a civic treasure and the human stories behind the crisis.</p>
-      <p class="meta">By <strong>Rishekaaa</strong> · August 2026 · Multimedia feature</p>
+      <p class="kicker editable-text" id="kicker">Investigative report</p>
+      <h2 class="editable-text" id="heroTitle">How Patan’s 16th-century Sauga Hiti became a modern sewage hazard</h2>
+      <p class="editable-text" id="heroIntro">From historic water spouts to contaminated streets, this article traces the decay of a civic treasure and the human stories behind the crisis.</p>
+      <p class="meta editable-text" id="heroMeta">By <strong>Rishekaaa</strong> · August 2026 · Multimedia feature</p>
     </div>
   </section>
+
+  <aside class="editor-panel hidden" id="editorPanel">
+    <h3>Article editor</h3>
+    <div class="editor-grid">
+      <div class="editor-row">
+        <label for="siteTitleInput">Main page title</label>
+        <input id="siteTitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="kickerInput">Kicker text</label>
+        <input id="kickerInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="heroTitleInput">Hero headline</label>
+        <input id="heroTitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="heroIntroInput">Hero intro paragraph</label>
+        <textarea id="heroIntroInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="heroMetaInput">Byline / meta</label>
+        <input id="heroMetaInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="leadParaInput">Lead paragraph</label>
+        <textarea id="leadParaInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="scene1TitleInput">Scene 1 title</label>
+        <input id="scene1TitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="scene1TextInput">Scene 1 text</label>
+        <textarea id="scene1TextInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="scene1ImageUrl">Scene 1 image URL</label>
+        <input id="scene1ImageUrl" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="scene1ImageAlt">Scene 1 image alt text</label>
+        <input id="scene1ImageAlt" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="quoteTextInput">Quote text</label>
+        <textarea id="quoteTextInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="quoteAuthorInput">Quote author</label>
+        <input id="quoteAuthorInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="scene2TitleInput">Scene 2 title</label>
+        <input id="scene2TitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="scene2TextInput">Scene 2 text</label>
+        <textarea id="scene2TextInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="videoUrlInput">Video source URL</label>
+        <input id="videoUrlInput" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="videoPosterInput">Video poster URL</label>
+        <input id="videoPosterInput" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="column1TitleInput">Column 1 title</label>
+        <input id="column1TitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="column1TextInput">Column 1 text</label>
+        <textarea id="column1TextInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="column2TitleInput">Column 2 title</label>
+        <input id="column2TitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="column2TextInput">Column 2 text</label>
+        <textarea id="column2TextInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="galleryTitleInput">Gallery title</label>
+        <input id="galleryTitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="galleryDescInput">Gallery description</label>
+        <textarea id="galleryDescInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="galleryImage1Url">Gallery image 1 URL</label>
+        <input id="galleryImage1Url" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="galleryImage2Url">Gallery image 2 URL</label>
+        <input id="galleryImage2Url" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="audioTitleInput">Audio section title</label>
+        <input id="audioTitleInput" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="audioDescInput">Audio description</label>
+        <textarea id="audioDescInput"></textarea>
+      </div>
+      <div class="editor-row">
+        <label for="audioUrlInput">Audio source URL</label>
+        <input id="audioUrlInput" type="url" />
+      </div>
+      <div class="editor-row">
+        <label for="timeline1Input">Timeline item 1</label>
+        <input id="timeline1Input" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="timeline2Input">Timeline item 2</label>
+        <input id="timeline2Input" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="timeline3Input">Timeline item 3</label>
+        <input id="timeline3Input" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="timeline4Input">Timeline item 4</label>
+        <input id="timeline4Input" type="text" />
+      </div>
+      <div class="editor-row">
+        <label for="footerTextInput">Footer text</label>
+        <textarea id="footerTextInput"></textarea>
+      </div>
+    </div>
+  </aside>
 
   <main>
     <article class="story" id="report">
       <section class="lead">
-        <p>The old water system of Patan, built in the 1500s, still stands. But decades of neglect, modern plumbing, and urban waste have turned the historic Sauga Hiti into a source of contamination.</p>
+        <p class="editable-text" id="leadPara">The old water system of Patan, built in the 1500s, still stands. But decades of neglect, modern plumbing, and urban waste have turned the historic Sauga Hiti into a source of contamination.</p>
       </section>
 
       <section class="scene">
         <div class="scene-media">
-          <img src="https://images.unsplash.com/photo-1529027976377-86f5526f4d0d?auto=format&fit=crop&w=1200&q=80" alt="Ancient stone fountain in Patan" />
+          <img id="scene1Image" src="https://images.unsplash.com/photo-1529027976377-86f5526f4d0d?auto=format&fit=crop&w=1200&q=80" alt="Ancient stone fountain in Patan" />
         </div>
         <div class="scene-text">
-          <h3>Where history meets the drain</h3>
-          <p>The structure that once supplied sacred water for centuries now stands beside overflowing sewers and broken pipes. Local residents speak of a smell that lingers through the narrow lanes near the square.</p>
+          <h3 class="editable-text" id="scene1Title">Where history meets the drain</h3>
+          <p class="editable-text" id="scene1Text">The structure that once supplied sacred water for centuries now stands beside overflowing sewers and broken pipes. Local residents speak of a smell that lingers through the narrow lanes near the square.</p>
         </div>
       </section>
 
       <section class="quote-block">
-        <blockquote>
+        <blockquote class="editable-text" id="quoteText">
           “We lived with the tap water for generations. Now the water has changed and so has everything around it.”
-          <span>— Local elder, Patan</span>
         </blockquote>
+        <span class="editable-text" id="quoteAuthor">— Local elder, Patan</span>
       </section>
 
       <section class="scene alt">
         <div class="scene-text">
-          <h3>The health cost of a failing system</h3>
-          <p>Doctors in the area report rising cases of skin irritation and stomach illness. Children who play near the old spout are especially vulnerable to infection from contaminated water and leaking sewage.</p>
+          <h3 class="editable-text" id="scene2Title">The health cost of a failing system</h3>
+          <p class="editable-text" id="scene2Text">Doctors in the area report rising cases of skin irritation and stomach illness. Children who play near the old spout are especially vulnerable to infection from contaminated water and leaking sewage.</p>
         </div>
         <div class="scene-media">
-          <video controls poster="https://images.unsplash.com/photo-1472112396252-0b31d8839f6d?auto=format&fit=crop&w=1200&q=80">
-            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
+          <video id="scene2Video" controls poster="https://images.unsplash.com/photo-1472112396252-0b31d8839f6d?auto=format&fit=crop&w=1200&q=80">
+            <source id="scene2VideoSrc" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4" />
             Your browser does not support HTML5 video.
           </video>
         </div>
@@ -70,33 +211,33 @@
 
       <section class="section-columns">
         <div>
-          <h4>A fragile legacy</h4>
-          <p>The Sauga Hiti system is part of Kathmandu Valley’s UNESCO-crafted legacy, yet municipal funding has not kept pace with the city’s expansion. Engineers worry that the next monsoon may expose the old fountain to even more contamination.</p>
+          <h4 class="editable-text" id="column1Title">A fragile legacy</h4>
+          <p class="editable-text" id="column1Text">The Sauga Hiti system is part of Kathmandu Valley’s UNESCO-crafted legacy, yet municipal funding has not kept pace with the city’s expansion. Engineers worry that the next monsoon may expose the old fountain to even more contamination.</p>
         </div>
         <div>
-          <h4>Community response</h4>
-          <p>Neighborhood groups are collecting petitions and proposing small repairs. Their hope is to preserve the site while protecting residents from the creeping sewage threat.</p>
+          <h4 class="editable-text" id="column2Title">Community response</h4>
+          <p class="editable-text" id="column2Text">Neighborhood groups are collecting petitions and proposing small repairs. Their hope is to preserve the site while protecting residents from the creeping sewage threat.</p>
         </div>
       </section>
     </article>
 
     <section class="media-card" id="gallery">
       <div>
-        <h3>Visual gallery</h3>
-        <p>Scenes from the lanes around Sauga Hiti, captured in the moment where heritage gives way to hazard.</p>
+        <h3 class="editable-text" id="galleryTitle">Visual gallery</h3>
+        <p class="editable-text" id="galleryDesc">Scenes from the lanes around Sauga Hiti, captured in the moment where heritage gives way to hazard.</p>
       </div>
       <div class="gallery">
-        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Historic spout with fresco" />
-        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80" alt="Narrow street near water system" />
+        <img id="galleryImage1" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Historic spout with fresco" />
+        <img id="galleryImage2" src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80" alt="Narrow street near water system" />
       </div>
     </section>
 
     <section class="audio-story" id="audio">
       <div>
-        <h3>Audio dispatch</h3>
-        <p>Listen to the sounds of the old city and a firsthand account from a local resident.</p>
-        <audio controls>
-          <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+        <h3 class="editable-text" id="audioTitle">Audio dispatch</h3>
+        <p class="editable-text" id="audioDesc">Listen to the sounds of the old city and a firsthand account from a local resident.</p>
+        <audio id="audioPlayer" controls>
+          <source id="audioSrc" src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
           Your browser does not support the audio element.
         </audio>
       </div>
@@ -105,16 +246,245 @@
     <section class="timeline" id="timeline">
       <h3>Timeline of decay</h3>
       <ol>
-        <li><strong>1550s</strong> — Sauga Hiti built as part of a royal water network.</li>
-        <li><strong>1970s</strong> — Urban growth begins to strain local drains.</li>
-        <li><strong>2000s</strong> — Sewage seepage appears near the heritage site.</li>
-        <li><strong>2026</strong> — Investigation reveals contamination and public health risks.</li>
+        <li class="editable-text" id="timeline1">1550s — Sauga Hiti built as part of a royal water network.</li>
+        <li class="editable-text" id="timeline2">1970s — Urban growth begins to strain local drains.</li>
+        <li class="editable-text" id="timeline3">2000s — Sewage seepage appears near the heritage site.</li>
+        <li class="editable-text" id="timeline4">2026 — Investigation reveals contamination and public health risks.</li>
       </ol>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>Published by The Chronicle · Built as a multimedia feature for awareness and preservation.</p>
+    <p class="editable-text" id="footerText">Published by The Chronicle · Built as a multimedia feature for awareness and preservation.</p>
   </footer>
+
+  <script>
+    const defaultData = {
+      siteTitle: 'Poisoning the Age-old System',
+      siteEyebrow: 'The Chronicle',
+      kicker: 'Investigative report',
+      heroTitle: 'How Patan’s 16th-century Sauga Hiti became a modern sewage hazard',
+      heroIntro: 'From historic water spouts to contaminated streets, this article traces the decay of a civic treasure and the human stories behind the crisis.',
+      heroMeta: 'By Rishekaaa · August 2026 · Multimedia feature',
+      leadPara: 'The old water system of Patan, built in the 1500s, still stands. But decades of neglect, modern plumbing, and urban waste have turned the historic Sauga Hiti into a source of contamination.',
+      scene1Title: 'Where history meets the drain',
+      scene1Text: 'The structure that once supplied sacred water for centuries now stands beside overflowing sewers and broken pipes. Local residents speak of a smell that lingers through the narrow lanes near the square.',
+      scene1ImageUrl: 'https://images.unsplash.com/photo-1529027976377-86f5526f4d0d?auto=format&fit=crop&w=1200&q=80',
+      scene1ImageAlt: 'Ancient stone fountain in Patan',
+      quoteText: '“We lived with the tap water for generations. Now the water has changed and so has everything around it.”',
+      quoteAuthor: '— Local elder, Patan',
+      scene2Title: 'The health cost of a failing system',
+      scene2Text: 'Doctors in the area report rising cases of skin irritation and stomach illness. Children who play near the old spout are especially vulnerable to infection from contaminated water and leaking sewage.',
+      scene2VideoUrl: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+      scene2VideoPoster: 'https://images.unsplash.com/photo-1472112396252-0b31d8839f6d?auto=format&fit=crop&w=1200&q=80',
+      column1Title: 'A fragile legacy',
+      column1Text: 'The Sauga Hiti system is part of Kathmandu Valley’s UNESCO-crafted legacy, yet municipal funding has not kept pace with the city’s expansion. Engineers worry that the next monsoon may expose the old fountain to even more contamination.',
+      column2Title: 'Community response',
+      column2Text: 'Neighborhood groups are collecting petitions and proposing small repairs. Their hope is to preserve the site while protecting residents from the creeping sewage threat.',
+      galleryTitle: 'Visual gallery',
+      galleryDesc: 'Scenes from the lanes around Sauga Hiti, captured in the moment where heritage gives way to hazard.',
+      galleryImage1Url: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80',
+      galleryImage2Url: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80',
+      audioTitle: 'Audio dispatch',
+      audioDesc: 'Listen to the sounds of the old city and a firsthand account from a local resident.',
+      audioUrl: 'https://www.w3schools.com/html/horse.mp3',
+      timeline1: '1550s — Sauga Hiti built as part of a royal water network.',
+      timeline2: '1970s — Urban growth begins to strain local drains.',
+      timeline3: '2000s — Sewage seepage appears near the heritage site.',
+      timeline4: '2026 — Investigation reveals contamination and public health risks.',
+      footerText: 'Published by The Chronicle · Built as a multimedia feature for awareness and preservation.'
+    };
+
+    const editableIds = [
+      'siteTitle','siteEyebrow','kicker','heroTitle','heroIntro','heroMeta','leadPara',
+      'scene1Title','scene1Text','quoteText','quoteAuthor','scene2Title','scene2Text',
+      'column1Title','column1Text','column2Title','column2Text','galleryTitle','galleryDesc',
+      'audioTitle','audioDesc','timeline1','timeline2','timeline3','timeline4','footerText'
+    ];
+
+    function setText(id, value) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = value;
+    }
+
+    function getText(id) {
+      const el = document.getElementById(id);
+      return el ? el.textContent.trim() : '';
+    }
+
+    function setAttr(id, attr, value) {
+      const el = document.getElementById(id);
+      if (el && value !== undefined && value !== null) el.setAttribute(attr, value);
+    }
+
+    function getAttr(id, attr) {
+      const el = document.getElementById(id);
+      return el ? el.getAttribute(attr) : '';
+    }
+
+    function getStoredData() {
+      const stored = localStorage.getItem('articleEditorData');
+      return stored ? JSON.parse(stored) : defaultData;
+    }
+
+    function saveStoredData(data) {
+      localStorage.setItem('articleEditorData', JSON.stringify(data));
+    }
+
+    function loadPage(data) {
+      setText('siteTitle', data.siteTitle);
+      setText('siteEyebrow', data.siteEyebrow);
+      setText('kicker', data.kicker);
+      setText('heroTitle', data.heroTitle);
+      setText('heroIntro', data.heroIntro);
+      setText('heroMeta', data.heroMeta);
+      setText('leadPara', data.leadPara);
+      setText('scene1Title', data.scene1Title);
+      setText('scene1Text', data.scene1Text);
+      setAttr('scene1Image', 'src', data.scene1ImageUrl);
+      setAttr('scene1Image', 'alt', data.scene1ImageAlt);
+      setText('quoteText', data.quoteText);
+      setText('quoteAuthor', data.quoteAuthor);
+      setText('scene2Title', data.scene2Title);
+      setText('scene2Text', data.scene2Text);
+      setAttr('scene2VideoSrc', 'src', data.scene2VideoUrl);
+      setAttr('scene2Video', 'poster', data.scene2VideoPoster);
+      const video = document.getElementById('scene2Video');
+      if (video) video.load();
+      setText('column1Title', data.column1Title);
+      setText('column1Text', data.column1Text);
+      setText('column2Title', data.column2Title);
+      setText('column2Text', data.column2Text);
+      setText('galleryTitle', data.galleryTitle);
+      setText('galleryDesc', data.galleryDesc);
+      setAttr('galleryImage1', 'src', data.galleryImage1Url);
+      setAttr('galleryImage2', 'src', data.galleryImage2Url);
+      setText('audioTitle', data.audioTitle);
+      setText('audioDesc', data.audioDesc);
+      setAttr('audioSrc', 'src', data.audioUrl);
+      const audio = document.getElementById('audioPlayer');
+      if (audio) audio.load();
+      setText('timeline1', data.timeline1);
+      setText('timeline2', data.timeline2);
+      setText('timeline3', data.timeline3);
+      setText('timeline4', data.timeline4);
+      setText('footerText', data.footerText);
+    }
+
+    function loadEditorFields(data) {
+      document.getElementById('siteTitleInput').value = data.siteTitle;
+      document.getElementById('kickerInput').value = data.kicker;
+      document.getElementById('heroTitleInput').value = data.heroTitle;
+      document.getElementById('heroIntroInput').value = data.heroIntro;
+      document.getElementById('heroMetaInput').value = data.heroMeta;
+      document.getElementById('leadParaInput').value = data.leadPara;
+      document.getElementById('scene1TitleInput').value = data.scene1Title;
+      document.getElementById('scene1TextInput').value = data.scene1Text;
+      document.getElementById('scene1ImageUrl').value = data.scene1ImageUrl;
+      document.getElementById('scene1ImageAlt').value = data.scene1ImageAlt;
+      document.getElementById('quoteTextInput').value = data.quoteText;
+      document.getElementById('quoteAuthorInput').value = data.quoteAuthor;
+      document.getElementById('scene2TitleInput').value = data.scene2Title;
+      document.getElementById('scene2TextInput').value = data.scene2Text;
+      document.getElementById('videoUrlInput').value = data.scene2VideoUrl;
+      document.getElementById('videoPosterInput').value = data.scene2VideoPoster;
+      document.getElementById('column1TitleInput').value = data.column1Title;
+      document.getElementById('column1TextInput').value = data.column1Text;
+      document.getElementById('column2TitleInput').value = data.column2Title;
+      document.getElementById('column2TextInput').value = data.column2Text;
+      document.getElementById('galleryTitleInput').value = data.galleryTitle;
+      document.getElementById('galleryDescInput').value = data.galleryDesc;
+      document.getElementById('galleryImage1Url').value = data.galleryImage1Url;
+      document.getElementById('galleryImage2Url').value = data.galleryImage2Url;
+      document.getElementById('audioTitleInput').value = data.audioTitle;
+      document.getElementById('audioDescInput').value = data.audioDesc;
+      document.getElementById('audioUrlInput').value = data.audioUrl;
+      document.getElementById('timeline1Input').value = data.timeline1;
+      document.getElementById('timeline2Input').value = data.timeline2;
+      document.getElementById('timeline3Input').value = data.timeline3;
+      document.getElementById('timeline4Input').value = data.timeline4;
+      document.getElementById('footerTextInput').value = data.footerText;
+    }
+
+    function gatherCurrentData() {
+      const data = {
+        siteTitle: getText('siteTitle'),
+        siteEyebrow: getText('siteEyebrow'),
+        kicker: getText('kicker'),
+        heroTitle: getText('heroTitle'),
+        heroIntro: getText('heroIntro'),
+        heroMeta: getText('heroMeta'),
+        leadPara: getText('leadPara'),
+        scene1Title: getText('scene1Title'),
+        scene1Text: getText('scene1Text'),
+        scene1ImageUrl: document.getElementById('scene1ImageUrl').value.trim(),
+        scene1ImageAlt: document.getElementById('scene1ImageAlt').value.trim(),
+        quoteText: getText('quoteText'),
+        quoteAuthor: getText('quoteAuthor'),
+        scene2Title: getText('scene2Title'),
+        scene2Text: getText('scene2Text'),
+        scene2VideoUrl: document.getElementById('videoUrlInput').value.trim(),
+        scene2VideoPoster: document.getElementById('videoPosterInput').value.trim(),
+        column1Title: getText('column1Title'),
+        column1Text: getText('column1Text'),
+        column2Title: getText('column2Title'),
+        column2Text: getText('column2Text'),
+        galleryTitle: getText('galleryTitle'),
+        galleryDesc: getText('galleryDesc'),
+        galleryImage1Url: document.getElementById('galleryImage1Url').value.trim(),
+        galleryImage2Url: document.getElementById('galleryImage2Url').value.trim(),
+        audioTitle: getText('audioTitle'),
+        audioDesc: getText('audioDesc'),
+        audioUrl: document.getElementById('audioUrlInput').value.trim(),
+        timeline1: getText('timeline1'),
+        timeline2: getText('timeline2'),
+        timeline3: getText('timeline3'),
+        timeline4: getText('timeline4'),
+        footerText: getText('footerText')
+      };
+      return data;
+    }
+
+    function setEditMode(enabled) {
+      document.querySelectorAll('.editable-text').forEach(el => {
+        el.contentEditable = enabled;
+        el.classList.toggle('editing-field', enabled);
+      });
+      document.getElementById('saveButton').classList.toggle('hidden', !enabled);
+      document.getElementById('resetButton').classList.toggle('hidden', !enabled);
+      document.getElementById('editorPanel').classList.toggle('hidden', !enabled);
+      document.querySelector('.editor-hint').classList.toggle('hidden', !enabled);
+      document.getElementById('editToggle').textContent = enabled ? 'Exit edit mode' : 'Edit article';
+      if (enabled) {
+        loadEditorFields(getStoredData());
+      }
+    }
+
+    function saveChanges() {
+      const data = gatherCurrentData();
+      saveStoredData(data);
+      loadPage(data);
+      setEditMode(false);
+    }
+
+    function resetDefaults() {
+      localStorage.removeItem('articleEditorData');
+      loadPage(defaultData);
+      setEditMode(false);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const data = getStoredData();
+      loadPage(data);
+
+      document.getElementById('editToggle').addEventListener('click', () => {
+        const enabled = !document.getElementById('saveButton').classList.contains('hidden');
+        setEditMode(!enabled);
+      });
+
+      document.getElementById('saveButton').addEventListener('click', saveChanges);
+      document.getElementById('resetButton').addEventListener('click', resetDefaults);
+    });
+  </script>
 </body>
 </html>
